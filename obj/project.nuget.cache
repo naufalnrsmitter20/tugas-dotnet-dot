@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Dp3LsCIzLJw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\SMK TELKOM 003\\OneDrive\\Documents\\Folder Programing Website\\kelas-indrustri-dot\\test\\test.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\SMK TELKOM 003\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.8\\microsoft.aspnetcore.openapi.9.0.8.nupkg.sha512",
+    "C:\\Users\\SMK TELKOM 003\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
